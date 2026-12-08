@@ -1,0 +1,17 @@
+{
+  "name": "TonsBridge School CBT Portal",
+  "short_name": "TonsBridge CBT",
+  "description": "Official TonsBridge School Computer-Based Testing Platform — True Knowledge Liberates.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b2545",
+  "theme_color": "#0b2545",
+  "icons": [
+    {
+      "src": "school-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
